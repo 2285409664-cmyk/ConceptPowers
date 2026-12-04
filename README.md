@@ -10,7 +10,7 @@ A Minecraft Java Edition RPG mod for co-op survival, dungeons and PvP(maybe). Ea
 
 Install the matching mod JAR on both the client and the server. Hold **V** to select a mode, tap **V** to prepare a contact or record, and press **R** to activate it.  The interface supports English and Simplified Chinese.
 
-**概念能力**是面向合作生存、副本和 PvP （也许）的 Minecraft Java 版 RPG 模组。每名玩家选择一种能力，冒险中获得的经验累计解锁五个档位。爆破能引爆方块、生物和投射物，动量能让玩家冲刺、把生物推向墙面，或让箭穿过地形，复原则能记录生命、饥饿或位置，随后回到记录的状态。
+**概念能力**是面向合作生存、副本和 PvP （也许）的 Minecraft Java 版 RPG 模组。每名玩家选择一种能力，冒险中获得的经验累计解锁五个档位。爆破能引爆方块、生物和投射物，动量能让玩家冲刺、把生物推向墙面、穿透地形，复原则能记录生命、饥饿或位置，随后回到记录的状态。
 
 客户端和服务端都要安装与游戏版本对应的 JAR。长按 **V** 选择模式，短按 **V** 准备附能或保存记录，按 **R** 施放。
 
