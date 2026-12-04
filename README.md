@@ -24,16 +24,6 @@ This source tree is based on version **0.3.1**. Run the following commands from 
 - **1.21.1 · NeoForge** — JDK 21. Run `./mod-1.21.1/gradlew -p mod-1.21.1 build`.
 - **26.3 · NeoForge** — JDK 25. Run `./mod-1.21.1/gradlew -p mod-26.3 build`.
 
-## Game tests · 游戏内回归测试
-
-Each project includes server-side tests for ability rules and interactions. Use the command for the version you are changing.
-
-```sh
-./mod-1.21.1/gradlew -p mod-1.20.1 -PlegacyGameTests runGameTestServer
-./mod-1.21.1/gradlew -p mod-1.21.1 -I gradle/volley-gametest.init.gradle runGameTestServer
-./mod-1.21.1/gradlew -p mod-26.3 -PportGameTests runGameTestServer
-```
-
 ## License · 许可
 
 Concept Powers is available under the MIT License. Third-party components retain their own licenses. 本项目的原创部分使用 MIT 许可证，第三方组件沿用各自的许可。[MIT License](LICENSE) · [Third-party notices](THIRD_PARTY_NOTICES.md)
