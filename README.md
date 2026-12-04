@@ -28,7 +28,7 @@ Each project includes server-side tests for ability rules and interactions. Use 
 
 ```sh
 ./mod-1.21.1/gradlew -p mod-1.20.1 -PlegacyGameTests runGameTestServer
-./mod-1.21.1/gradlew -p mod-1.21.1 -I mod-1.21.1/gradle/volley-gametest.init.gradle runGameTestServer
+./mod-1.21.1/gradlew -p mod-1.21.1 -I gradle/volley-gametest.init.gradle runGameTestServer
 ./mod-1.21.1/gradlew -p mod-26.3 -PportGameTests runGameTestServer
 ```
 
