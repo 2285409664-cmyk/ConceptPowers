@@ -139,7 +139,7 @@ sourceSets.main.resources.srcDir generateModMetadata
 neoForge.ideSyncTask generateModMetadata
 
 tasks.named('processResources') {
-    from('../LICENSE', '../mod/TEMPLATE_LICENSE.txt', '../THIRD_PARTY_NOTICES.md')
+    from('../LICENSE', 'TEMPLATE_LICENSE.txt', '../THIRD_PARTY_NOTICES.md')
 }
 
 // Example configuration to allow publishing using the maven-publish plugin

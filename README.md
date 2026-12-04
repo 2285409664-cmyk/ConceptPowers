@@ -14,22 +14,22 @@ Install the matching mod JAR on both the client and the server. Hold **V** to se
 
 ## Build · 构建
 
-This source tree is based on version **0.3.1**. Run the following commands from the **repository root**. Use `mod\gradlew.bat` on Windows. The first build downloads the development dependencies. Each JAR is written to the selected project's `build/libs/` directory.
+This source tree is based on version **0.3.1**. Run the following commands from the **repository root**. Use `mod-1.21.1\gradlew.bat` on Windows. The first build downloads the development dependencies. Each JAR is written to the selected project's `build/libs/` directory.
 
 从仓库根目录运行对应的命令。三个版本共用仓库内的 Gradle Wrapper 和 `common/`，并分别生成可安装的 JAR。
 
-- **1.20.1 · Forge / NeoForge** — JDK 17 for the mod and JDK 21 for development dependencies. Run `./mod/gradlew -p mod-1.20.1 build`.
-- **1.21.1 · NeoForge** — JDK 21. Run `./mod/gradlew -p mod build`.
-- **26.3 · NeoForge** — JDK 25. Run `./mod/gradlew -p mod-26.3 build`.
+- **1.20.1 · Forge / NeoForge** — JDK 17 for the mod and JDK 21 for development dependencies. Run `./mod-1.21.1/gradlew -p mod-1.20.1 build`.
+- **1.21.1 · NeoForge** — JDK 21. Run `./mod-1.21.1/gradlew -p mod-1.21.1 build`.
+- **26.3 · NeoForge** — JDK 25. Run `./mod-1.21.1/gradlew -p mod-26.3 build`.
 
 ## Game tests · 游戏内回归测试
 
 Each project includes server-side tests for ability rules and interactions. Use the command for the version you are changing.
 
 ```sh
-./mod/gradlew -p mod-1.20.1 -PlegacyGameTests runGameTestServer
-./mod/gradlew -p mod -I mod/gradle/volley-gametest.init.gradle runGameTestServer
-./mod/gradlew -p mod-26.3 -PportGameTests runGameTestServer
+./mod-1.21.1/gradlew -p mod-1.20.1 -PlegacyGameTests runGameTestServer
+./mod-1.21.1/gradlew -p mod-1.21.1 -I mod-1.21.1/gradle/volley-gametest.init.gradle runGameTestServer
+./mod-1.21.1/gradlew -p mod-26.3 -PportGameTests runGameTestServer
 ```
 
 ## License · 许可

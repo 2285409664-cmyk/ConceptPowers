@@ -4,8 +4,8 @@ Concept Powers source code is distributed under the [MIT License](LICENSE). The 
 
 ## Build tools
 
-- **NeoForge MDK.** The 1.21.1 build uses the NeoForged project’s ModDevGradle template. Its MIT license and copyright notice are preserved in [the template license](mod/TEMPLATE_LICENSE.txt). [Upstream template](https://github.com/NeoForgeMDKs/MDK-1.21.1-ModDevGradle)
-- **Gradle Wrapper.** The `gradlew` and `gradlew.bat` scripts and the wrapper JAR in `mod/` are distributed under Apache License 2.0. The scripts contain upstream notices and the wrapper JAR contains the license text at `META-INF/LICENSE`. The wrapper downloads the Gradle distribution for building the mod. [Gradle license](https://github.com/gradle/gradle/blob/v9.2.1/LICENSE)
+- **NeoForge MDK.** The 1.21.1 build uses the NeoForged project’s ModDevGradle template. Its MIT license and copyright notice are preserved in [the template license](mod-1.21.1/TEMPLATE_LICENSE.txt). [Upstream template](https://github.com/NeoForgeMDKs/MDK-1.21.1-ModDevGradle)
+- **Gradle Wrapper.** The `gradlew` and `gradlew.bat` scripts and the wrapper JAR in `mod-1.21.1/` are distributed under Apache License 2.0. The scripts contain upstream notices and the wrapper JAR contains the license text at `META-INF/LICENSE`. The wrapper downloads the Gradle distribution for building the mod. [Gradle license](https://github.com/gradle/gradle/blob/v9.2.1/LICENSE)
 
 ## Bundled runtime library
 

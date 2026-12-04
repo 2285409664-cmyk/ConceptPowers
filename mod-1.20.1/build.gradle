@@ -4,7 +4,7 @@ plugins {
 }
 
 def mainProperties = new Properties()
-file('../mod/gradle.properties').withInputStream { mainProperties.load(it) }
+file('../mod-1.21.1/gradle.properties').withInputStream { mainProperties.load(it) }
 version = mod_version
 group = mainProperties.mod_group_id
 base.archivesName = 'conceptpowers-1.20.1'
@@ -36,7 +36,7 @@ def compatibleSources = [
 ].collect { 'dev/conceptpowers/' + it + '.java' }
 def sharedSources = tasks.register('syncSharedJava', Sync) {
     inputs.files(fileTree(legacyJava))
-    from('../mod/src/main/java') {
+    from('../mod-1.21.1/src/main/java') {
         include compatibleSources
         exclude { entry -> new File(legacyJava, entry.path).isFile() }
     }
@@ -64,8 +64,8 @@ jar.manifest.attributes('MixinConfigs': 'conceptpowers.mixins.json')
 tasks.named('processResources') {
     def metadata = [version: project.version.toString(), mod_license: mainProperties.mod_license]
     inputs.properties(metadata)
-    from('../LICENSE', '../mod/TEMPLATE_LICENSE.txt', '../THIRD_PARTY_NOTICES.md')
-    from('../mod/src/main/resources') {
+    from('../LICENSE', '../mod-1.21.1/TEMPLATE_LICENSE.txt', '../THIRD_PARTY_NOTICES.md')
+    from('../mod-1.21.1/src/main/resources') {
         include 'assets/**', 'data/conceptpowers/damage_type/**'
     }
     filesMatching('META-INF/mods.toml') { expand(metadata) }

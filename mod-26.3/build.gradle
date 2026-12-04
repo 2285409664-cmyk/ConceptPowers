@@ -4,7 +4,7 @@ plugins {
 }
 
 def shared = new Properties()
-file('../mod/gradle.properties').withInputStream { shared.load(it) }
+file('../mod-1.21.1/gradle.properties').withInputStream { shared.load(it) }
 version = mod_version
 group = shared.mod_group_id
 base.archivesName = "conceptpowers-${minecraft_version}"
@@ -46,7 +46,7 @@ def metadata = [
     neo_version: neo_version
 ]
 tasks.named('processResources') {
-    from('../LICENSE', '../mod/TEMPLATE_LICENSE.txt', '../THIRD_PARTY_NOTICES.md')
+    from('../LICENSE', '../mod-1.21.1/TEMPLATE_LICENSE.txt', '../THIRD_PARTY_NOTICES.md')
     inputs.properties(metadata)
     from('src/main/templates') { expand(metadata) }
 }
