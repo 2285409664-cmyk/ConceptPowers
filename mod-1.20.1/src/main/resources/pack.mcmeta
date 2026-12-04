@@ -1,0 +1,9 @@
+{
+  "pack": {
+    "description": {
+      "translate": "pack.conceptpowers.description",
+      "fallback": "Concept Powers resources and recipes"
+    },
+    "pack_format": 15
+  }
+}

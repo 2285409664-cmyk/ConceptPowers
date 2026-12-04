@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:smithing_transform",
+  "template": "minecraft:netherite_upgrade_smithing_template",
+  "base": "minecraft:arrow",
+  "addition": "minecraft:netherite_ingot",
+  "result": { "id": "conceptpowers:netherite_arrow", "count": 1 }
+}

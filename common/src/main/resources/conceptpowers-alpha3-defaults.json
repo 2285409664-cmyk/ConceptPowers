@@ -1,0 +1,327 @@
+{
+  "version": "0.3.0-alpha.3",
+  "note": "仅以下字段可配置。每组数组为一至五档，修改后重启游戏/服务器。经验门槛、120秒恢复等待与道具规则固定在代码中。",
+  "resource": {
+    "capacity": [
+      100,
+      200,
+      500,
+      1200,
+      1000000
+    ],
+    "recoveryPerSec": [
+      10,
+      25,
+      100,
+      400,
+      10000000
+    ],
+    "mediumRangeBlocks": [
+      32,
+      48,
+      64,
+      96,
+      160
+    ]
+  },
+  "momentum": {
+    "lightMana": [
+      2,
+      3,
+      5,
+      9,
+      20
+    ],
+    "lightDeltaSpeed": [
+      12,
+      16,
+      20,
+      25,
+      30
+    ],
+    "lightSpeedLimit": [
+      18,
+      24,
+      30,
+      36,
+      44
+    ],
+    "strongMana": [
+      6,
+      11,
+      22,
+      40,
+      100
+    ],
+    "strongDeltaSpeed": [
+      32,
+      44,
+      58,
+      76,
+      100
+    ],
+    "activeSpeedLimit": [
+      42,
+      58,
+      76,
+      100,
+      130
+    ],
+    "manualImpulseIntervalSec": [
+      0.3,
+      0.25,
+      0.2,
+      0.15,
+      0.1
+    ],
+    "impactDamageCap": [
+      5,
+      7,
+      10,
+      14,
+      20
+    ],
+    "flightSpeed": [
+      10,
+      12,
+      15,
+      18,
+      24
+    ],
+    "impactDamageSlope": 0.2,
+    "playerCollisionReductionFraction": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "dashFallReductionFraction": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "chargeMaxExtraTicks": [
+      20,
+      30,
+      40,
+      50,
+      60
+    ],
+    "chargeExtraSpeed": [
+      30,
+      50,
+      80,
+      130,
+      200
+    ],
+    "chargeMinRawDamage": [
+      12,
+      22,
+      40,
+      70,
+      120
+    ],
+    "chargeShatterRadius": [
+      0,
+      1,
+      2,
+      3,
+      4.5
+    ],
+    "chargeMaxBrokenBlocks": [
+      0,
+      12,
+      40,
+      100,
+      256
+    ],
+    "chargeExtraMana": [
+      8,
+      16,
+      32,
+      64,
+      160
+    ],
+    "chargedProjectileSpeedLimit": 300
+  },
+  "restoration": {
+    "healthFullManaFraction": [
+      0.9,
+      0.75,
+      0.6,
+      0.45,
+      0.3
+    ],
+    "positionRangeBlocks": [
+      64,
+      128,
+      256,
+      512,
+      2048
+    ],
+    "positionBaseMana": 20,
+    "positionManaPer2Blocks": 1,
+    "hungerFullFractionMana": 40
+  },
+  "explosion": {
+    "resistanceFraction": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "instant": {
+      "mana": [
+        6,
+        9,
+        16,
+        28,
+        50
+      ],
+      "damage": [
+        10,
+        14,
+        20,
+        28,
+        40
+      ],
+      "radius": [
+        3,
+        3.5,
+        4.25,
+        5.25,
+        6.5
+      ],
+      "terrainPower": [
+        3,
+        4,
+        5.5,
+        7.5,
+        10
+      ],
+      "terrainRadius": [
+        2,
+        2.75,
+        3.5,
+        4.5,
+        6
+      ]
+    },
+    "short": {
+      "mana": [
+        16,
+        26,
+        50,
+        100,
+        180
+      ],
+      "damage": [
+        20,
+        28,
+        40,
+        58,
+        84
+      ],
+      "radius": [
+        4,
+        4.75,
+        5.75,
+        7,
+        8.5
+      ],
+      "terrainPower": [
+        4,
+        5.5,
+        7,
+        9,
+        12
+      ],
+      "terrainRadius": [
+        3,
+        4,
+        5,
+        6.5,
+        8
+      ]
+    },
+    "long": {
+      "mana": [
+        28,
+        46,
+        90,
+        180,
+        320
+      ],
+      "damage": [
+        32,
+        46,
+        68,
+        100,
+        144
+      ],
+      "radius": [
+        5.5,
+        6.5,
+        8,
+        10,
+        12.5
+      ],
+      "terrainPower": [
+        5.5,
+        7,
+        9,
+        12,
+        16
+      ],
+      "terrainRadius": [
+        4.5,
+        5.5,
+        7,
+        9,
+        11
+      ]
+    },
+    "self": {
+      "mana": [
+        80,
+        160,
+        400,
+        1000,
+        5000
+      ],
+      "damage": [
+        80,
+        112,
+        160,
+        240,
+        320
+      ],
+      "radius": [
+        8,
+        10,
+        14,
+        18,
+        24
+      ],
+      "terrainPower": [
+        7,
+        9,
+        12,
+        15,
+        20
+      ],
+      "terrainRadius": [
+        6,
+        8,
+        10,
+        13,
+        16
+      ]
+    },
+    "netheriteArrowSpeedMultiplier": 1.35
+  }
+}

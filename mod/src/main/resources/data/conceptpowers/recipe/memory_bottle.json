@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "equipment",
+  "ingredients": [
+    { "item": "minecraft:glass_bottle" },
+    { "item": "minecraft:glass_bottle" },
+    { "item": "minecraft:glass_bottle" },
+    { "item": "minecraft:glass_bottle" },
+    { "item": "minecraft:echo_shard" },
+    { "item": "minecraft:dragon_breath" }
+  ],
+  "result": { "id": "conceptpowers:memory_bottle", "count": 4 }
+}

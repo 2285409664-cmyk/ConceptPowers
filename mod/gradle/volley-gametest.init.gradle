@@ -1,0 +1,14 @@
+// Opt-in integration checks. Test classes/resources are never included in the release JAR.
+// ./gradlew -I gradle/volley-gametest.init.gradle runGameTestServer --offline --no-daemon
+allprojects {
+    afterEvaluate { project ->
+        def neo = project.extensions.findByName('neoForge')
+        if (neo != null) {
+            neo.mods.named('conceptpowers') { sourceSet(project.sourceSets.test) }
+            neo.runs.named('gameTestServer') {
+                gameDirectory = project.layout.buildDirectory.dir('volley-gametest-run')
+                systemProperty 'mixin.debug.export', 'true'
+            }
+        }
+    }
+}

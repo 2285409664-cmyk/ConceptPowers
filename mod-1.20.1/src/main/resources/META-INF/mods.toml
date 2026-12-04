@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[47,48)"
+license="${mod_license}"
+[[mods]]
+modId="conceptpowers"
+version="${version}"
+displayName="Concept Powers"
+description='''Three conceptual abilities: explosion, momentum and restoration.'''
+[[dependencies.conceptpowers]]
+modId="forge"
+mandatory=true
+versionRange="[47.1,48)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.conceptpowers]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1]"
+ordering="NONE"
+side="BOTH"

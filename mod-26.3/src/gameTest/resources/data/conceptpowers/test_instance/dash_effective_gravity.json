@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "conceptpowers:dash_effective_gravity",
+  "max_ticks": 80,
+  "structure": "minecraft:empty"
+}

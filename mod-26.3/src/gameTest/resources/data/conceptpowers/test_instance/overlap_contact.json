@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "conceptpowers:overlap_contact",
+  "max_ticks": 80,
+  "structure": "conceptpowers:dirt_range"
+}

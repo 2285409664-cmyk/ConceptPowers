@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/crossbow_pulling_2",
+  "textures": {
+    "layer1": "conceptpowers:item/netherite_crossbow_pulling_2"
+  }
+}

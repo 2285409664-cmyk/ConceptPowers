@@ -1,0 +1,82 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev.legacyforge' version '2.0.148'
+}
+
+def mainProperties = new Properties()
+file('../mod/gradle.properties').withInputStream { mainProperties.load(it) }
+version = mod_version
+group = mainProperties.mod_group_id
+base.archivesName = 'conceptpowers-1.20.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(17)
+
+legacyForge {
+    accessTransformers = files("src/main/resources/META-INF/accesstransformer.cfg")
+    enable {
+        neoForgeVersion = '1.20.1-47.1.106'
+        disableRecompilation = true
+    }
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+        gameTestServer { type = 'gameTestServer'; systemProperty 'forge.enabledGameTestNamespaces', 'conceptpowers' }
+    }
+    mods { conceptpowers { sourceSet sourceSets.main } }
+}
+
+def legacyJava = file('src/main/java')
+// These 1.21.1 sources also compile against the legacy APIs. Keep new ports opt-in.
+def compatibleSources = [
+    'AbilityHud', 'AbilitySnapshot', 'ActionIntake', 'CombatPermissions',
+    'MarkerProjection', 'MomentumCollision', 'MomentumLightPush', 'NockedArrowProperties',
+    'Power', 'PowerMenuBackdrop', 'PowerMenuEffects', 'PowerMenuLayout',
+    'PowerScreen', 'PublicBowChargeReader', 'RecordNames', 'RecoveryGlow', 'RestorationRecords', 'State', 'TransparentRelease',
+    'mixin/EntityStepAccess', 'mixin/IronSpellShotMixin', 'mixin/ItemStackShotMixin',
+    'mixin/LightStepMixin', 'mixin/NockedBowModelMixin', 'mixin/NetheriteArrowHitMixin', 'mixin/SelfDashGravityMixin'
+].collect { 'dev/conceptpowers/' + it + '.java' }
+def sharedSources = tasks.register('syncSharedJava', Sync) {
+    inputs.files(fileTree(legacyJava))
+    from('../mod/src/main/java') {
+        include compatibleSources
+        exclude { entry -> new File(legacyJava, entry.path).isFile() }
+    }
+    into(layout.buildDirectory.dir('generated/sharedJava'))
+}
+sourceSets.main.java.srcDir(sharedSources)
+sourceSets.main.java.srcDir('../common/src/main/java')
+sourceSets.main.resources.srcDir('../common/src/main/resources')
+
+repositories { mavenCentral() }
+dependencies {
+    annotationProcessor 'org.spongepowered:mixin:0.8.5:processor'
+    compileOnly 'io.github.llamalad7:mixinextras-common:0.5.0'
+    annotationProcessor 'io.github.llamalad7:mixinextras-common:0.5.0'
+    jarJar(implementation('io.github.llamalad7:mixinextras-forge:0.5.0')) {
+        version { strictly('[0.5.0,0.6)'); prefer '0.5.0' }
+    }
+}
+mixin {
+    add sourceSets.main, 'conceptpowers.refmap.json'
+    config 'conceptpowers.mixins.json'
+}
+jar.manifest.attributes('MixinConfigs': 'conceptpowers.mixins.json')
+
+tasks.named('processResources') {
+    def metadata = [version: project.version.toString(), mod_license: mainProperties.mod_license]
+    inputs.properties(metadata)
+    from('../LICENSE', '../mod/TEMPLATE_LICENSE.txt', '../THIRD_PARTY_NOTICES.md')
+    from('../mod/src/main/resources') {
+        include 'assets/**', 'data/conceptpowers/damage_type/**'
+    }
+    filesMatching('META-INF/mods.toml') { expand(metadata) }
+}
+
+sourceSets.test.compileClasspath += sourceSets.main.compileClasspath
+sourceSets.test.runtimeClasspath += sourceSets.main.runtimeClasspath
+tasks.named('test') { exclude '**/*GameTests*.class' }
+
+// Only the opt-in test run exposes test classes and structures to the mod loader.
+if (providers.gradleProperty('legacyGameTests').isPresent()) {
+    legacyForge.mods.named('conceptpowers') { sourceSet sourceSets.test }
+    legacyForge.runs.named('gameTestServer') { gameDirectory = layout.buildDirectory.dir('game-tests') }
+}

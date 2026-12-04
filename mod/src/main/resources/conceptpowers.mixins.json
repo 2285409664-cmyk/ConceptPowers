@@ -1,0 +1,21 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "dev.conceptpowers.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AbilityExplosionMixin",
+    "ItemUseOnShotMixin",
+    "ItemStackShotMixin",
+    "NetheriteArrowHitMixin",
+    "PlayerShotMixin",
+    "IronSpellShotMixin",
+    "EntityStepAccess",
+    "LightStepMixin",
+    "SelfDashGravityMixin"
+  ],
+  "client": ["NockedBowModelMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

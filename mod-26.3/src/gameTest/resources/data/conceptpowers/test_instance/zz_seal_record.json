@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "conceptpowers:zz_seal_record",
+  "max_ticks": 20,
+  "structure": "minecraft:empty"
+}

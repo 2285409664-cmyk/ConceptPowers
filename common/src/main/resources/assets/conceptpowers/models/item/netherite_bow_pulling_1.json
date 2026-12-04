@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/bow_pulling_1",
+  "textures": {
+    "layer1": "conceptpowers:item/netherite_bow_pulling_1"
+  }
+}

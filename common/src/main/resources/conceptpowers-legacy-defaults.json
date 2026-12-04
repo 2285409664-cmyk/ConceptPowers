@@ -1,0 +1,268 @@
+{
+  "version": "0.3.0-alpha.1",
+  "note": "仅以下字段可配置。每组数组为一至五档，修改后重启游戏/服务器。经验门槛、120秒恢复等待与道具规则固定在代码中。",
+  "resource": {
+    "capacity": [
+      100,
+      200,
+      500,
+      1200,
+      1000000
+    ],
+    "recoveryPerSec": [
+      10,
+      25,
+      100,
+      400,
+      10000000
+    ],
+    "mediumRangeBlocks": [
+      32,
+      48,
+      64,
+      96,
+      160
+    ]
+  },
+  "momentum": {
+    "lightMana": [
+      2,
+      3,
+      5,
+      9,
+      20
+    ],
+    "lightDeltaSpeed": [
+      4,
+      6,
+      9,
+      12,
+      16
+    ],
+    "lightSpeedLimit": [
+      8,
+      12,
+      18,
+      24,
+      32
+    ],
+    "strongMana": [
+      6,
+      11,
+      22,
+      40,
+      100
+    ],
+    "strongDeltaSpeed": [
+      10,
+      15,
+      22,
+      32,
+      48
+    ],
+    "activeSpeedLimit": [
+      16,
+      24,
+      36,
+      54,
+      80
+    ],
+    "manualImpulseIntervalSec": [
+      0.3,
+      0.25,
+      0.2,
+      0.15,
+      0.1
+    ],
+    "impactDamageCap": [
+      32,
+      32,
+      32,
+      32,
+      48
+    ],
+    "flightSpeed": [
+      10,
+      12,
+      15,
+      18,
+      24
+    ]
+  },
+  "restoration": {
+    "healthFullManaFraction": [
+      0.9,
+      0.75,
+      0.6,
+      0.45,
+      0.3
+    ],
+    "positionRangeBlocks": [
+      64,
+      128,
+      256,
+      512,
+      2048
+    ],
+    "positionBaseMana": 20,
+    "positionManaPer2Blocks": 1,
+    "hungerFullFractionMana": 40
+  },
+  "explosion": {
+    "resistanceFraction": [
+      0.2,
+      0.3,
+      0.4,
+      0.5,
+      0.6
+    ],
+    "instant": {
+      "mana": [
+        6,
+        9,
+        16,
+        28,
+        50
+      ],
+      "damage": [
+        4,
+        6,
+        8,
+        12,
+        16
+      ],
+      "radius": [
+        2,
+        2.25,
+        2.5,
+        3,
+        3.5
+      ],
+      "terrainPower": [
+        1,
+        1.1,
+        1.25,
+        1.4,
+        1.6
+      ],
+      "terrainRadius": [
+        1.5,
+        1.75,
+        2,
+        2.25,
+        2.5
+      ]
+    },
+    "short": {
+      "mana": [
+        16,
+        26,
+        50,
+        100,
+        180
+      ],
+      "damage": [
+        10,
+        14,
+        20,
+        28,
+        36
+      ],
+      "radius": [
+        3,
+        3.5,
+        4,
+        5,
+        6
+      ],
+      "terrainPower": [
+        2,
+        2.5,
+        3,
+        3.5,
+        4
+      ],
+      "terrainRadius": [
+        2.5,
+        3,
+        3.5,
+        4,
+        5
+      ]
+    },
+    "long": {
+      "mana": [
+        28,
+        46,
+        90,
+        180,
+        320
+      ],
+      "damage": [
+        18,
+        24,
+        34,
+        48,
+        64
+      ],
+      "radius": [
+        4,
+        4.75,
+        5.5,
+        7,
+        9
+      ],
+      "terrainPower": [
+        3,
+        3.5,
+        4.5,
+        5.5,
+        6.5
+      ],
+      "terrainRadius": [
+        3.5,
+        4,
+        5,
+        6,
+        7.5
+      ]
+    },
+    "self": {
+      "mana": [
+        80,
+        160,
+        400,
+        1000,
+        5000
+      ],
+      "damage": [
+        40,
+        56,
+        80,
+        120,
+        160
+      ],
+      "radius": [
+        7,
+        9,
+        12,
+        16,
+        22
+      ],
+      "terrainPower": [
+        5,
+        6,
+        7,
+        8,
+        10
+      ],
+      "terrainRadius": [
+        5,
+        6,
+        8,
+        10,
+        12
+      ]
+    }
+  }
+}

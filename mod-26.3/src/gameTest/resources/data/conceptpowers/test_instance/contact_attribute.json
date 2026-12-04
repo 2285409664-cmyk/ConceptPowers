@@ -1,0 +1,7 @@
+{
+  "type": "minecraft:function",
+  "environment": "minecraft:default",
+  "function": "conceptpowers:contact_attribute",
+  "max_ticks": 80,
+  "structure": "conceptpowers:dirt_range"
+}
